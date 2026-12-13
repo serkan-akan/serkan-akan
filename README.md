@@ -7,7 +7,7 @@ Yapay zekâ, makine öğrenmesi, veri bilimi ve eğitim teknolojileri üzerine �
 
 ## Öğrenciler için ders kaynakları
 
-**[Ders kataloğunu açın](https://github.com/serkan-akan/internetprogramciligi2.github.io/tree/main/dersler)** · **[Web sitesini görüntüleyin](https://serkan-akan.github.io/internetprogramciligi2.github.io/)**
+**[Ders kataloğunu açın](https://github.com/serkan-akan/internetprogramciligi2.github.io/tree/main/dersler)** · **[Web sitesini görüntüleyin](https://serkan-akan.github.io/)**
 
 | Ders | Depo |
 |---|---|
