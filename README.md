@@ -3,26 +3,26 @@
 **Öğretim Görevlisi · Yapay Zekâ · Veri Bilimi · Yazılım Eğitimi**  
 Kütahya, Türkiye
 
-Yapay zekâ, makine öğrenmesi, veri bilimi ve eğitim teknolojileri üzerine çalışan bir akademisyenim. Derslerimde kuramsal temeli uygulama, problem çözme ve proje geliştirme ile bir araya getiriyorum. Bu profilde öğrencilerim için ders notlarını ve yazılım kaynaklarını paylaşıyorum.
+Yapay zekâ, makine öğrenmesi, veri bilimi ve eğitim teknolojileri üzerine çalışıyorum. Derslerimde kuramsal temeli uygulama, problem çözme ve proje geliştirme ile bir araya getiriyorum.
 
 ## Öğrenciler için ders kaynakları
 
-| Ders | İçerik | Kaynaklar |
-|---|---|---|
-| **Veritabanı I** | SQL temelleri, sorgulama ve veritabanı programlama | [Ders notları ve haftalık plan](https://github.com/serkan-akan/Veritaban-I) · [Web tabanlı haftalık içerikler](https://github.com/serkan-akan/Veritabani_1.github.io) |
-| **Nesne Tabanlı Programlama I** | C# temelleri ve nesne yönelimli programlama | [Ders deposu](https://github.com/serkan-akan/NesneTabanliProgramlama1) |
-| **İnternet Programcılığı II** | Haftalık ders içerikleri ve uygulama materyalleri | [Ders deposu](https://github.com/serkan-akan/internetprogramciligi2.github.io) |
+**[Ders kataloğunu açın](https://github.com/serkan-akan/internetprogramciligi2.github.io/tree/main/dersler)** · **[Web sitesini görüntüleyin](https://serkan-akan.github.io/internetprogramciligi2.github.io/)**
 
-### Verdiğim diğer dersler
+| Ders | Depo |
+|---|---|
+| Programlama Temelleri | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/programlama-temelleri.html) |
+| Sanallaştırma ve Bulut Teknolojileri | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/sanallastirma-bulut.html) |
+| Veri Tabanı I | [Ders notları](https://github.com/serkan-akan/Veritaban-I) · [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/veritabani-i.html) |
+| Veri Tabanı II | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/veritabani-ii.html) |
+| Veritabanı Sorgulama Dilleri | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/veritabani-sorgulama-dilleri.html) |
+| Veri Tabanı Uygulamaları | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/veritabani-uygulamalari.html) |
+| Nesne Tabanlı Programlama I | [Ders notları](https://github.com/serkan-akan/NesneTabanliProgramlama1) · [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/nesne-tabanli-programlama-i.html) |
+| Nesne Tabanlı Programlama II | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/nesne-tabanli-programlama-ii.html) |
+| Web Tasarımı | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/web-tasarimi.html) |
+| Web Tasarımının Temelleri | [Çalışma sayfası](https://github.com/serkan-akan/internetprogramciligi2.github.io/blob/main/dersler/web-tasariminin-temelleri.html) |
 
-- Programlama Temelleri
-- Web Tasarımı
-- Veritabanı II
-- Bulut Bilişim ve Sunucu
-
-Bu derslerin kaynak bağlantıları hazır oldukça burada yayımlanacaktır.
-
-> Ders materyalleri ilgili depolarda güncellenir. En güncel içerik için bağlantılı ders deposunu takip edebilirsiniz.
+Ders kataloğunda uygulama etkinlikleri, öz değerlendirme soruları ve resmî ders bilgi paketi bağlantıları bulunur. Şube tekrarları tek ders başlığında birleştirilmiştir. Haftalık plan ve duyurularda öğretim elemanı açıklamalarını esas alın.
 
 ## Akademik ilgi alanları
 
@@ -44,5 +44,4 @@ Bu derslerin kaynak bağlantıları hazır oldukça burada yayımlanacaktır.
 - [Instagram](https://www.instagram.com/septe.marte/)
 
 ---
-
 *Öğrenciler ve açık kaynak topluluğu için hazırlanan ders kaynaklarına hoş geldiniz.*
